@@ -1,22 +1,36 @@
-# ⚡ AEGIS – The IT Expert
+⚡ LuminaryX AI
 
-**Created by Andrei Vieru, a 15-year-old AI Engineer from Romania.**
+Created by Andrei Vieru, a 16-year-old builder and AI developer from Romania.
 
-AEGIS is a free, global AI expert dedicated to IT, Cybersecurity, and Artificial Intelligence. It is built to help anyone, anywhere, understand complex technology in simple terms.
+LuminaryX AI is the next-generation evolution of my journey in software, autonomous tooling, and futuristic automotive vision — connected to LuminaryX, Luminaryx Garage, and LuminaryxBrand. Built from a clean slate with a focus on clarity, safety, and practical engineering.
 
-## 🌍 Key Features
-- **100% Free & Unlimited:** No premium plans, no hidden fees.
-- **Constantly Growing Expert Knowledge Base:** Covers Programming, Cybersecurity, Cloud Computing, Networking, Operating Systems, Tech History, and more.
-- **6 Languages:** Romanian, English, Spanish, Chinese (Simplified), Hindi, and Arabic.
-- **White Hat Philosophy:** Built ethically to educate and protect.
+---
 
-## 🛡️ What AEGIS Can Do
-- Answer questions about programming, security, and AI.
-- Explain technical concepts in a simple, clear way.
-- Provide a safe, ad-free learning environment.
+🌐 Core Focus
 
-## 🚀 My Mission
-I believe knowledge should be free. I built AEGIS to be a lighthouse for anyone starting their journey in IT, just like I did. I improve it every single day. This is not just a project. It's the beginning of a global tech career.
+- CLEAN ARCHITECTURE & MODULARITY: Built in Python with structured, readable components designed to grow step by step.
+- SAFETY & GUARDRAILS FIRST: Designed around defensive checks, controlled boundaries, and clear verification habits (starting with modules like zone_guard.py).
+- AUTOMOTIVE & CREATIVE ECOSYSTEM: Bridges software engineering with futuristic concept design, Luminaryx Garage, and visual storytelling.
+- PRACTICAL & TRANSPARENT: Clear documentation, honest scope, and continuous iteration without unnecessary noise.
 
-## 📞 Contact
-For collaborations, you can reach me on WhatsApp (text only): **0722 911 793**
+---
+
+🛠️ What's Being Built
+
+- CORE MODULES & GUARDS: Foundational Python scripts and safety checks (such as zone_guard.py) before expanding into broader workflows.
+- SMART ASSISTANCE & AUTOMATION: Structured tools aimed at helping users organize, verify, and navigate technical or automotive concepts cleanly.
+- ECOSYSTEM INTEGRATION: Connecting code, concept art (LuminaryxBrand on Zedge: https://marketplace-next-v2.zedge.net/profiles/3dc92da2-688c-4a1f-ba02-e4d572a8eb3a), and community updates (LuminaryX Official: https://whatsapp.com/channel/0029Vb9U5HxFcow7yQZZsu1a).
+
+---
+
+🚀 Vision & Direction
+
+Starting fresh means keeping the lessons learned and letting go of old constraints. LuminaryX AI is about building real skills, clean code, and a cohesive creative-technical identity over time — one commit and one well-tested module at a time.
+
+---
+
+🔗 Links & Contact
+
+- ZEDGE: LuminaryxBrand — https://marketplace-next-v2.zedge.net/profiles/3dc92da2-688c-4a1f-ba02-e4d572a8eb3a
+- WHATSAPP CHANNEL: LuminaryX Official — https://whatsapp.com/channel/0029Vb9U5HxFcow7yQZZsu1a
+- CONTACT: WhatsApp (text only): +40 722 911 793
